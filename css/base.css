@@ -1,0 +1,59 @@
+:root {
+    --bg: #000;
+    --surface-1: #0a0a0a;
+    --surface-2: #111111;
+    --surface-3: #1a1a1a;
+    --surface-4: #222222;
+    --border: rgba(255, 255, 255, 0.06);
+    --border-strong: rgba(255, 255, 255, 0.12);
+    --text-1: #f0f0f0;
+    --text-2: #888;
+    --text-3: #444;
+    --accent: #00ff88;
+    --accent-dim: rgba(0, 255, 136, 0.08);
+    --accent-dim2: rgba(0, 255, 136, 0.15);
+    --font-mono:
+        "JetBrains Mono", "Fira Code", "Courier New", monospace;
+    --font-sans:
+        -apple-system, "SF Pro Text", "Helvetica Neue", system-ui,
+        sans-serif;
+    --radius: 6px;
+    --sidebar-width: 256px;
+    --header-height: 56px;
+}
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    font-size: 16px;
+}
+body {
+    background: var(--bg);
+    color: var(--text-1);
+    font-family: var(--font-sans);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ===== SCROLLBARS ===== */
+::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #222;
+    border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #333;
+}
